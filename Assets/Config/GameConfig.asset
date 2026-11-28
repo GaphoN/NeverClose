@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd28abf3e39733a4daa2d259ba600ae6, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  shiftDuration: 720
+  phases:
+  - endTime: 240
+    strangeChance: 0.25
+    phraseChance: 0.35
+    monitorDelay: {x: 80, y: 150}
+  - endTime: 480
+    strangeChance: 0.4
+    phraseChance: 0.6
+    monitorDelay: {x: 45, y: 90}
+  - endTime: 720
+    strangeChance: 0.55
+    phraseChance: 0.85
+    monitorDelay: {x: 25, y: 55}
+  startingMoney: 100
+  startingLives: 3
+  patienceSeconds: 30
+  walkSpeed: 2.5
+  spawnDelay: 1.5
+  extraRandomDelay: 1.5
+  leaveWhenClosedDelay: 3
+  repairTime: 3
+  firstEventDelay: 70
